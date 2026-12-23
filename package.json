@@ -27,6 +27,7 @@
       "js-yaml": {
         "argparse": "2.0.1"
       }
-    }
+    },
+    "domutils": "4.1.0"
   }
 }
