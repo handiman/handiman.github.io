@@ -14,12 +14,12 @@
     "serve": "npm run build && npx @11ty/eleventy --incremental --serve"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
-    "markdown-it": "^15.1.0",
+    "markdown-it": "^15.2.1",
     "markdown-it-emoji": "^3.1.0",
-    "rimraf": "^6.1.5",
-    "sass": "^2.1.0",
+    "rimraf": "^6.1.6",
+    "sass": "^2.3.0",
     "yaml": "^2.9.1"
   },
   "overrides": {
